@@ -64,14 +64,14 @@ export function generateXlsxTemplate(): Uint8Array {
   XLSX.utils.book_append_sheet(wb, wsQuestions, 'Questions');
 
   const instructionsData = [
-    ['QuizDeck Spreadsheet Template Instructions'],
+    ['ItemDeck Spreadsheet Template Instructions'],
     [''],
     ['1. Fill in your questions on the "Questions" worksheet. Do not rename column headers.'],
     ['2. Required columns: question, option_a, option_b, correct_answer, question_type.'],
     ['3. Optional columns: question_id, option_c, option_d, explanation, section, points.'],
     ['4. IMPORTANT: correct_answer refers to the ORIGINAL option letter (A, B, C, or D), not its randomized display position.'],
     ['5. Supported question_type is currently: multiple_choice.'],
-    ['6. Save as .xlsx and upload into QuizDeck to preview, edit, and present.'],
+    ['6. Save as .xlsx and upload into ItemDeck to preview, edit, and present.'],
   ];
   const wsInstructions = XLSX.utils.aoa_to_sheet(instructionsData);
   wsInstructions['!cols'] = [{ wch: 96 }];
@@ -154,7 +154,7 @@ export function parseXlsxQuiz(
           severity: 'error',
           code: 'NO_WORKSHEETS',
           message: 'The XLSX workbook contains no worksheets.',
-          suggestion: 'Download the QuizDeck XLSX template and add rows to the "Questions" sheet.',
+          suggestion: 'Download the ItemDeck XLSX template and add rows to the "Questions" sheet.',
         },
       ],
       quiz: null,
@@ -171,7 +171,7 @@ export function parseXlsxQuiz(
       severity: 'warning',
       code: 'DEFAULT_SHEET_USED',
       message: `No "Questions" worksheet found; read first worksheet "${targetSheetName}".`,
-      suggestion: 'Name the question sheet "Questions" to match the QuizDeck template.',
+      suggestion: 'Name the question sheet "Questions" to match the ItemDeck template.',
     });
   }
 

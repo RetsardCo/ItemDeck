@@ -1,19 +1,27 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+  <img src="public/banner.png" alt="ItemDeck — Classroom Quiz Preparation & Projector Presentation" width="100%" />
 </div>
 
-# Run and deploy your AI Studio app
+# ItemDeck
 
-This contains everything you need to run your app locally.
-https://ai.studio/apps/b2bdaf87-a074-4a66-b3c4-55ad59f42887
+**Local-first classroom quiz preparation, template import, and projector-friendly presentation tool.**
+
+Convert structured `.xlsx`, `.docx`, `.csv`, or `.json` quiz templates into readable, projector-friendly classroom presentations with teacher-controlled answer reveal, safe randomization, linked second-screen display sync, and adaptive typography.
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+3. Build for production:
+   ```bash
+   npm run lint
+   npm run build
+   ```

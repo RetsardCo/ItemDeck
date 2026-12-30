@@ -36,7 +36,7 @@ export const PrivacyAndDataView: React.FC<PrivacyAndDataViewProps> = ({
   const handleExportLibrary = () => {
     const json = buildLibraryBackupJson(quizzes);
     const stamp = new Date().toISOString().slice(0, 10);
-    downloadTextFile(json, `quizdeck-library-backup-${stamp}.json`, 'application/json');
+    downloadTextFile(json, `itemdeck-library-backup-${stamp}.json`, 'application/json');
     setStatusMessage({
       type: 'success',
       text: `Exported backup of ${quizzes.length} ${quizzes.length === 1 ? 'quiz' : 'quizzes'}.`,
@@ -69,7 +69,7 @@ export const PrivacyAndDataView: React.FC<PrivacyAndDataViewProps> = ({
           Local Data &amp; Privacy
         </h1>
         <p className="mt-2 text-sm text-slate-600 leading-relaxed">
-          QuizDeck is designed as a local-first classroom utility. Understand where your files live
+          ItemDeck is designed as a local-first classroom utility. Understand where your files live
           and manage backups below.
         </p>
       </div>
@@ -153,7 +153,7 @@ export const PrivacyAndDataView: React.FC<PrivacyAndDataViewProps> = ({
             accept=".json,application/json"
             onChange={handleBackupFileChange}
             className="hidden"
-            aria-label="Choose QuizDeck backup JSON file"
+            aria-label="Choose ItemDeck backup JSON file"
           />
 
           <button
@@ -201,7 +201,7 @@ export const PrivacyAndDataView: React.FC<PrivacyAndDataViewProps> = ({
         >
           <div className="w-full max-w-md rounded-xl border border-slate-200 bg-white p-6 shadow-xl">
             <h2 id="clear-data-heading" className="text-lg font-bold text-slate-950">
-              Clear all local QuizDeck data?
+              Clear all local ItemDeck data?
             </h2>
             <p className="mt-2 text-sm text-slate-600">
               All {quizzes.length} quizzes and any active presentation session stored on this

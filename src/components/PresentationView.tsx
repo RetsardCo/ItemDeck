@@ -258,7 +258,7 @@ export const PresentationView: React.FC<PresentationViewProps> = ({
       {/* Subtle Top Utility Strip (never hover-only; guarantees fullscreen recovery & panel toggle) */}
       <div className="flex h-12 shrink-0 items-center justify-between gap-4 border-b border-slate-800 bg-slate-900 px-3 sm:px-4 text-slate-200">
         <div className="flex items-center gap-3 min-w-0 text-xs">
-          <span className="font-bold text-white whitespace-nowrap shrink-0">QuizDeck</span>
+          <span className="font-bold text-white whitespace-nowrap shrink-0">ItemDeck</span>
           <span aria-hidden="true" className="text-slate-600">
             ·
           </span>

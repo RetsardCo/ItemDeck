@@ -1,13 +1,13 @@
 import { SAMPLE_QUIZZES } from '../data/sampleQuizzes';
 import { PresentationSession, Quiz, SCHEMA_VERSION } from '../domain/types';
 
-const DB_NAME = 'quizdeck_local_db';
+const DB_NAME = 'itemdeck_local_db';
 const DB_VERSION = 1;
 const STORE_QUIZZES = 'quizzes';
 const STORE_SESSIONS = 'sessions';
-const SEEDED_FLAG_KEY = 'quizdeck_seeded_v1';
-const FALLBACK_QUIZZES_KEY = 'quizdeck_fallback_quizzes_v1';
-const FALLBACK_SESSION_KEY = 'quizdeck_fallback_session_v1';
+const SEEDED_FLAG_KEY = 'itemdeck_seeded_v1';
+const FALLBACK_QUIZZES_KEY = 'itemdeck_fallback_quizzes_v1';
+const FALLBACK_SESSION_KEY = 'itemdeck_fallback_session_v1';
 const ACTIVE_SESSION_KEY = 'active_session';
 
 export interface PersistenceResult<T = void> {
@@ -270,7 +270,7 @@ export async function clearAllLocalData(): Promise<PersistenceResult> {
 export interface LibraryBackupPayload {
   schema_version: string;
   exported_at: string;
-  app: 'QuizDeck';
+  app: 'ItemDeck' | 'QuizDeck';
   quizzes: Quiz[];
 }
 
@@ -278,7 +278,7 @@ export function buildLibraryBackupJson(quizzes: Quiz[]): string {
   const payload: LibraryBackupPayload = {
     schema_version: SCHEMA_VERSION,
     exported_at: new Date().toISOString(),
-    app: 'QuizDeck',
+    app: 'ItemDeck',
     quizzes,
   };
   return JSON.stringify(payload, null, 2);
@@ -295,7 +295,7 @@ export function parseLibraryBackupJson(content: string): {
       return {
         ok: false,
         quizzes: [],
-        error: 'Backup file does not contain a valid QuizDeck quizzes array.',
+        error: 'Backup file does not contain a valid ItemDeck quizzes array.',
       };
     }
     return { ok: true, quizzes: parsed.quizzes };

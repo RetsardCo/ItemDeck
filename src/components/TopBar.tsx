@@ -41,7 +41,7 @@ export const TopBar: React.FC<TopBarProps> = ({
           onClick={() => onNavigate('library')}
           className="text-lg font-bold tracking-tight text-slate-900 hover:text-blue-700 transition-colors whitespace-nowrap shrink-0 min-h-[40px] flex items-center"
         >
-          QuizDeck
+          ItemDeck
         </button>
 
         {/* Zone 2: Clean single-line text nav links */}

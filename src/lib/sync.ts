@@ -1,7 +1,7 @@
 import { PresentationSession } from '../domain/types';
 
-const CHANNEL_NAME = 'quizdeck-presenter-sync-v1';
-const STORAGE_FALLBACK_KEY = 'quizdeck-presenter-sync-msg-v1';
+const CHANNEL_NAME = 'itemdeck-presenter-sync-v1';
+const STORAGE_FALLBACK_KEY = 'itemdeck-presenter-sync-msg-v1';
 
 export interface ReviewDisplayState {
   reviewMode: 'one_by_one' | 'all';

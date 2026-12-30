@@ -196,7 +196,7 @@ export const LinkedDisplayView: React.FC<LinkedDisplayViewProps> = ({ sessionId 
         <WifiOff className="h-10 w-10 text-slate-400" aria-hidden="true" />
         <h1 className="mt-4 text-2xl font-bold">Waiting for Presenter Window</h1>
         <p className="mt-2 max-w-md text-sm text-slate-400 leading-relaxed">
-          Keep the main QuizDeck presenter tab open in this same browser profile to synchronize
+          Keep the main ItemDeck presenter tab open in this same browser profile to synchronize
           slides automatically.
         </p>
       </div>

@@ -38,10 +38,10 @@ export default function App() {
     return <LinkedDisplayView sessionId={linkedDisplaySessionId} />;
   }
 
-  return <QuizDeckApp />;
+  return <ItemDeckApp />;
 }
 
-function QuizDeckApp() {
+function ItemDeckApp() {
   const urlParams = useMemo(() => {
     if (typeof window === 'undefined') return new URLSearchParams();
     return new URLSearchParams(window.location.search);
@@ -305,7 +305,7 @@ function QuizDeckApp() {
   if (loading) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-slate-50 text-sm text-slate-600">
-        Loading local QuizDeck library...
+        Loading local ItemDeck library...
       </div>
     );
   }
@@ -424,7 +424,7 @@ function QuizDeckApp() {
 
       <footer className="border-t border-slate-200 bg-white py-5 text-xs text-slate-500">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-          <span>QuizDeck · Local-first classroom quiz preparation and presentation</span>
+          <span>ItemDeck · Local-first classroom quiz preparation and presentation</span>
           <div className="flex items-center gap-4">
             <button
               type="button"

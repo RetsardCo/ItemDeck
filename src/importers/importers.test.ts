@@ -96,7 +96,7 @@ function makeFiftyQuestionQuiz(): Quiz {
 
 test('JSON template and rich fixture round-trip cleanly', () => {
   const tmpl = generateJsonTemplate();
-  const tmplReport = parseJsonQuiz(tmpl, 'quizdeck-template.json');
+  const tmplReport = parseJsonQuiz(tmpl, 'itemdeck-template.json');
   assert.equal(tmplReport.errors.length, 0);
   assert.equal(tmplReport.recognizedCount, 2);
 

@@ -123,32 +123,32 @@ export const TemplatesAndImportView: React.FC<TemplatesAndImportViewProps> = ({
     const bytes = generateXlsxTemplate();
     downloadBinaryFile(
       bytes,
-      'quizdeck-template.xlsx',
+      'itemdeck-template.xlsx',
       'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
     );
-    setDownloadNotice('Downloaded quizdeck-template.xlsx (Excel / Google Sheets).');
+    setDownloadNotice('Downloaded itemdeck-template.xlsx (Excel / Google Sheets).');
   };
 
   const handleDownloadDocx = async () => {
     const bytes = await generateDocxTemplate();
     downloadBinaryFile(
       bytes,
-      'quizdeck-template.docx',
+      'itemdeck-template.docx',
       'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
     );
-    setDownloadNotice('Downloaded quizdeck-template.docx (Microsoft Word / LibreOffice).');
+    setDownloadNotice('Downloaded itemdeck-template.docx (Microsoft Word / LibreOffice).');
   };
 
   const handleDownloadCsv = () => {
     const csv = generateCsvTemplate();
-    downloadTextFile(csv, 'quizdeck-template.csv', 'text/csv;charset=utf-8');
-    setDownloadNotice('Downloaded quizdeck-template.csv.');
+    downloadTextFile(csv, 'itemdeck-template.csv', 'text/csv;charset=utf-8');
+    setDownloadNotice('Downloaded itemdeck-template.csv.');
   };
 
   const handleDownloadJson = () => {
     const json = generateJsonTemplate();
-    downloadTextFile(json, 'quizdeck-template.json', 'application/json');
-    setDownloadNotice('Downloaded quizdeck-template.json (Canonical QuizDeck format).');
+    downloadTextFile(json, 'itemdeck-template.json', 'application/json');
+    setDownloadNotice('Downloaded itemdeck-template.json (Canonical ItemDeck format).');
   };
 
   const updateDraftQuestion = (
@@ -172,7 +172,7 @@ export const TemplatesAndImportView: React.FC<TemplatesAndImportViewProps> = ({
           </h1>
           <p className="mt-1.5 text-sm text-slate-600">
             {activeTab === 'templates'
-              ? 'Download a blank structured template with sample questions, fill it offline, then upload to QuizDeck.'
+              ? 'Download a blank structured template with sample questions, fill it offline, then upload to ItemDeck.'
               : 'Upload a filled XLSX, DOCX, CSV, or JSON quiz file. Imports are validated and previewed before saving.'}
           </p>
         </div>
@@ -322,7 +322,7 @@ export const TemplatesAndImportView: React.FC<TemplatesAndImportViewProps> = ({
                   <span className="text-xs text-slate-500">Lossless interchange</span>
                 </div>
                 <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">
-                  QuizDeck’s native schema preserving stable question IDs, option IDs,
+                  ItemDeck’s native schema preserving stable question IDs, option IDs,
                   <code className="font-mono text-xs"> correct_option_ids</code>, sections, and
                   metadata without conversion loss.
                 </p>
@@ -346,7 +346,7 @@ export const TemplatesAndImportView: React.FC<TemplatesAndImportViewProps> = ({
             <p className="mt-1.5 text-sm text-slate-600">
               Important: <strong className="font-semibold text-slate-900">correct_answer</strong>{' '}
               always refers to the original option label (A, B, C, or D) in your template—never the
-              shuffled letter shown during class. QuizDeck maps answers by stable option IDs so
+              shuffled letter shown during class. ItemDeck maps answers by stable option IDs so
               randomization never corrupts the answer key.
             </p>
             <div className="mt-4 overflow-x-auto rounded-lg border border-slate-200 bg-slate-50 p-3">

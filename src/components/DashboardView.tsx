@@ -231,7 +231,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         <section className="rounded-xl border border-slate-200 bg-white px-6 py-14 text-center">
           <h2 className="text-lg font-semibold text-slate-900">No quizzes in your local library</h2>
           <p className="mx-auto mt-2 max-w-md text-sm text-slate-600">
-            Create a new quiz directly in QuizDeck, download a structured spreadsheet or Word
+            Create a new quiz directly in ItemDeck, download a structured spreadsheet or Word
             template to fill offline, or import an existing quiz file.
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
